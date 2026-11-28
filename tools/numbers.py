@@ -78,7 +78,7 @@ function newQ(){Q=[];
 function quiz(){if(!Q.length)newQ();if(qi>=Q.length){$('nbody').innerHTML='<div class="asgn"><h2>Done</h2><p class="asd">You scored '+sc+' of '+Q.length+'.</p><button class="btn go big" id="qr">Try again</button></div>';$('qr').onclick=function(){newQ();quiz()};return}
  var q=Q[qi];$('nbody').innerHTML='<p class="asm">Question '+(qi+1)+' of '+Q.length+'</p><div class="asgn"><p class="asd">'+q.p+'</p><button class="btn go big" id="qp">'+ic()+' Hear it</button></div><div class="aopts">'+q.o.map(function(o){return '<button class="ao" data-v="'+esc(o)+'">'+esc(o)+'</button>'}).join('')+'</div><div id="qf" class="asm"></div><div class="arow"><button class="btn go" id="qn" hidden>Next</button></div>';
  ans=false;$('qp').onclick=function(){say(q.s)};say(q.s);
- document.querySelectorAll('.ao').forEach(function(b){b.onclick=function(){if(ans)return;ans=true;var ok=b.getAttribute('data-v')==q.a;if(ok)sc++;document.querySelectorAll('.ao').forEach(function(x){if(x.getAttribute('data-v')==q.a)x.classList.add('ok')});if(!ok)b.classList.add('no');$('qf').textContent=ok?'Correct.':'Not quite.';$('qn').hidden=false;$('qn').onclick=function(){qi++;quiz()}}})}
+ document.querySelectorAll('.ao').forEach(function(b){b.onclick=function(){if(ans)return;ans=true;var ok=b.getAttribute('data-v')==q.a;if(ok)sc++;document.querySelectorAll('.ao').forEach(function(x){if(x.getAttribute('data-v')==q.a)x.classList.add('ok')});if(!ok)b.classList.add('no');var f=$('qf');f.textContent=ok?'Correct!':'Incorrect. The answer is '+q.a+'.';f.className='asm qfb '+(ok?'qok':'qno');var done=false,go=function(){if(done)return;done=true;clearTimeout(tm);qi++;quiz()},tm=setTimeout(go,ok?1100:2000);$('qn').hidden=false;$('qn').onclick=go}})}
 function draw(){tabs();if(tab=='c')count();else if(tab=='t')tens();else if(tab=='b')big();else if(tab=='m')money();else if(tab=='k')clock();else quiz()}
 draw()})();
 </script>"""
@@ -93,7 +93,7 @@ NCSS = """<style>
 .ab .nany{display:flex;gap:8px;align-items:center}.ab .nany input{flex:1;padding:9px 10px;border-radius:10px;border:2px solid #f8ba2f;background:#fff;color:#0a2566;font-size:16px;font-weight:700}
 .ab .nphone{text-align:center;background:rgba(255,255,255,.08);border-radius:10px;padding:10px}.ab .nbig{color:#ffc700;font-size:30px;font-weight:800;letter-spacing:1px;direction:ltr}
 .ab .nr.half .nh{font-size:19px}.ab .nrb .nn{min-width:80px;font-size:12px;text-align:left}.ab .nrb .nh{font-size:17px}.ab .nrb .nt{font-size:11.5px}
-.ab .one .nr.half{flex-direction:row;justify-content:center;align-items:baseline;gap:8px;padding:3px 4px}.ab .one .nr.half .nh{font-size:20px;line-height:1.2}.ab .one .nr.half .nt{font-size:12px}.ab .one .nc2{margin-bottom:3px}
+.ab .one .nr.half{flex-direction:row;justify-content:center;align-items:baseline;gap:8px;padding:3px 4px}.ab .one .nr.half .nh{font-size:20px;line-height:1.2}.ab .one .nr.half .nt{font-size:20px;font-weight:700;opacity:1;color:#fff}@media(max-width:360px){.ab .one .nr.half .nh,.ab .one .nr.half .nt{font-size:16px}.ab .one .nr.half{gap:5px}}.ab .qfb{font-size:18px;font-weight:800;text-align:center;margin:6px 0}.ab .qok{color:#7dffa0}.ab .qno{color:#ffb4a8}.ab .one .nc2{margin-bottom:3px}
 .ab .btn:not(.go){background:#fff;box-shadow:0 3px 0 #9aa4bf}
 </style>"""
 def numbers_app():
