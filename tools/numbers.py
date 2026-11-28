@@ -26,9 +26,9 @@ function tabs(){var T=[['c','Count'],['t','Tens'],['b','Big'],['m','Money'],['k'
  document.querySelectorAll('.ct').forEach(function(b){b.onclick=function(){tab=b.getAttribute('data-t');draw()}})}
 function row(num,he,tr,sp){return '<button class="nr" data-s="'+esc(sp)+'"><span class="nn">'+num+'</span><span class="nh" lang="he" dir="rtl">'+he+'</span><span class="nt">'+esc(tr)+'</span><span class="np">'+ic()+'</span></button>'}
 function bind(){document.querySelectorAll('.nr').forEach(function(b){b.onclick=function(){say(b.getAttribute('data-s'))}})}
-function count(){var h='<h2>Counting 0 to 10</h2><div class="nhd"><span>Female form</span><span>Male form</span></div><div class="ncount">';
+function count(){var h='<h2>Counting 0 to 10</h2><div class="nhd"><span>Female form</span><span>Male form</span></div><div class="ncount one">';
  for(var i=0;i<=10;i++){var m=MAS[i];h+='<div class="nc2"><span class="nn">'+i+'</span><button class="nr half" data-s="'+FEM[i][0]+'"><span class="nh" lang="he" dir="rtl">'+FEM[i][1]+'</span><span class="nt">'+FEM[i][2]+'</span></button>'+(function(){var q=m||FEM[0];return '<button class="nr half" data-s="'+q[0]+'"><span class="nh" lang="he" dir="rtl">'+q[1]+'</span><span class="nt">'+q[2]+'</span></button>'})()+'</div>'}
- h+='</div><p class="asm">Every Hebrew number from 1 to 10 has a female form and a male form. Use the female form (left) for phone numbers, the time and plain counting. Use the male form (right) when the thing you count is a male word, like shekels: shlosha shekalim. When in doubt, the female form is the safe choice.</p>';
+ h+='</div><p class="asm">Female form: phone numbers, the time, plain counting. Male form: counting male words, like shlosha shekalim. When unsure, use the female form.</p>';
  $('nbody').innerHTML=h;bind()}
 function tens(){var h='<h2>11 to 19</h2><p class="asm" style="margin:0 0 6px">From 11 to 19 the female and male forms differ.</p>'+gp([11,12,13,14,15,16,17,18,19]);
  h+='<h2>Tens and hundreds</h2><p class="asm" style="margin:0 0 6px">Same for female and male.</p><div class="nlist">';[20,30,40,50,60,70,80,90,100,200,300,500,900].forEach(function(i){var w=nw(i);h+=row(i,w[0].replace(/[֑-ׇ]/g,''),w[1],w[0])});
@@ -83,7 +83,7 @@ function draw(){tabs();if(tab=='c')count();else if(tab=='t')tens();else if(tab==
 draw()})();
 </script>"""
 NCSS = """<style>
-.ab .nhd{display:grid;grid-template-columns:34px 1fr 1fr;gap:6px;font-size:11px;opacity:.85;margin:0 0 4px}.ab .nhd span:first-child{grid-column:2}
+.ab .nhd{display:grid;grid-template-columns:34px 1fr 1fr;gap:6px;font-size:15px;font-weight:800;color:#ffc700;text-align:center;margin:0 0 5px}.ab .nhd span:first-child{grid-column:2}
 .ab .nc2{display:grid;grid-template-columns:34px 1fr 1fr;gap:6px;align-items:center;margin-bottom:5px}
 .ab .nn{color:#fff;font-weight:800;font-size:16px;min-width:34px;text-align:center}
 .ab .nr{display:flex;align-items:center;gap:10px;width:100%;padding:7px 10px;border:2px solid transparent;border-radius:10px;background:rgba(255,255,255,.1);color:#fff;font-family:inherit;cursor:pointer;text-align:left}
@@ -93,6 +93,7 @@ NCSS = """<style>
 .ab .nany{display:flex;gap:8px;align-items:center}.ab .nany input{flex:1;padding:9px 10px;border-radius:10px;border:2px solid #f8ba2f;background:#fff;color:#0a2566;font-size:16px;font-weight:700}
 .ab .nphone{text-align:center;background:rgba(255,255,255,.08);border-radius:10px;padding:10px}.ab .nbig{color:#ffc700;font-size:30px;font-weight:800;letter-spacing:1px;direction:ltr}
 .ab .nr.half .nh{font-size:19px}.ab .nrb .nn{min-width:80px;font-size:12px;text-align:left}.ab .nrb .nh{font-size:17px}.ab .nrb .nt{font-size:11.5px}
+.ab .one .nr.half{flex-direction:row;justify-content:center;align-items:baseline;gap:8px;padding:3px 4px}.ab .one .nr.half .nh{font-size:20px;line-height:1.2}.ab .one .nr.half .nt{font-size:12px}.ab .one .nc2{margin-bottom:3px}
 .ab .btn:not(.go){background:#fff;box-shadow:0 3px 0 #9aa4bf}
 </style>"""
 def numbers_app():
