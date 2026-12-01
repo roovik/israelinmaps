@@ -495,7 +495,7 @@
    },
    {
     "slug": "chaval-al-ha-zman",
-    "img": null,
+    "img": "book-8-03-chaval-al-hazman",
     "he": "חבל על הזמן",
     "tr": "chaval al ha-zman",
     "lit": "A pity about the time.",
@@ -505,7 +505,7 @@
    },
    {
     "slug": "al-ha-esh",
-    "img": null,
+    "img": "book-8-04-al-haesh",
     "he": "על האש",
     "tr": "al ha-esh",
     "lit": "On the fire.",
@@ -515,7 +515,7 @@
    },
    {
     "slug": "ein-alav",
-    "img": null,
+    "img": "book-8-05-ein-alav",
     "he": "אין עליו",
     "tr": "ein alav",
     "lit": "There is nothing on him.",
@@ -525,7 +525,7 @@
    },
    {
     "slug": "zorem",
-    "img": null,
+    "img": "book-8-06-zorem",
     "he": "זורם",
     "tr": "zorem",
     "lit": "Flowing.",
