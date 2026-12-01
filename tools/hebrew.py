@@ -285,6 +285,7 @@ def lesson(l):
 hub(); travel(); survival(); food(); diploma()
 exec(compile(open(os.path.join(ROOT,'tools','alphabet.py'),encoding='utf-8').read(),'alphabet.py','exec'))
 exec(compile(open(os.path.join(ROOT,'tools','numbers.py'),encoding='utf-8').read(),'numbers.py','exec'))
+exec(compile(open(os.path.join(ROOT,'tools','idiom_book.py'),encoding='utf-8').read(),'idiom_book.py','exec'))
 exec(compile(open(os.path.join(ROOT,'tools','timemod.py'),encoding='utf-8').read(),'timemod.py','exec'))
 exec(compile(open(os.path.join(ROOT,'tools','hebrewapp.py'),encoding='utf-8').read(),'hebrewapp.py','exec'))
 for l in C['lessons']:
