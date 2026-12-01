@@ -1,0 +1,1130 @@
+{
+ "1": {
+  "convo": {
+   "title": "At the Office",
+   "setting": "Noa and Yossi, in a Tel Aviv office after lunch.",
+   "lines": [
+    [
+     "Noa",
+     "You look pleased with yourself."
+    ],
+    [
+     "Yossi",
+     "*Nafal li ha-asimon* (it finally clicked). The new client will never pay."
+    ],
+    [
+     "Noa",
+     "He will try *la'avod al mishehu* (to fool someone) with every invoice."
+    ],
+    [
+     "Yossi",
+     "I told the boss it was *katan alai* (easy for me) to chase him. Now I am not so sure."
+    ],
+    [
+     "Noa",
+     "Careful. A supplier *halach al kol ha-kupah* (risked everything) on one big order from him."
+    ],
+    [
+     "Yossi",
+     "And my cousin is *oved ba-shachor* (working off the books) for his brother, paid in cash."
+    ],
+    [
+     "Noa",
+     "*Torid hilukh* (ease off), Yossi."
+    ],
+    [
+     "Yossi",
+     "Fine. Coffee first, then the phone."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *nafal li ha-asimon* mean?",
+    "opts": [
+     "That is easy, I can handle it.",
+     "I suddenly understand something I had missed.",
+     "He risked everything on one try."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *katan alai* mean?",
+    "opts": [
+     "To fool someone, usually with a story that sounds believable.",
+     "That is easy, I can handle it.",
+     "Works for cash without reporting it, so no taxes are paid."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *la'avod al mishehu* mean?",
+    "opts": [
+     "He risked everything on one try.",
+     "To fool someone, usually with a story that sounds believable.",
+     "Calm down and slow down."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *halach al kol ha-kupah* mean?",
+    "opts": [
+     "Works for cash without reporting it, so no taxes are paid.",
+     "I suddenly understand something I had missed.",
+     "He risked everything on one try."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *oved ba-shachor* mean?",
+    "opts": [
+     "Works for cash without reporting it, so no taxes are paid.",
+     "Calm down and slow down.",
+     "That is easy, I can handle it."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *torid hilukh* mean?",
+    "opts": [
+     "I suddenly understand something I had missed.",
+     "To fool someone, usually with a story that sounds believable.",
+     "Calm down and slow down."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "fill",
+    "q": "Our neighbour pays his helper in cash and tells nobody. He is _____.",
+    "opts": [
+     "*nafal li ha-asimon*",
+     "*la'avod al mishehu*",
+     "*oved ba-shachor*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "fill",
+    "q": "The gambler put every coin he had on one card. He _____.",
+    "opts": [
+     "*torid hilukh*",
+     "*halach al kol ha-kupah*",
+     "*katan alai*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "scene",
+    "q": "Your friend is shouting at the printer and getting angrier. You say: _____.",
+    "opts": [
+     "*katan alai*",
+     "*halach al kol ha-kupah*",
+     "*torid hilukh*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"My token fell\"?",
+    "opts": [
+     "*nafal li ha-asimon*",
+     "*la'avod al mishehu*",
+     "*oved ba-shachor*"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "2": {
+  "convo": {
+   "title": "The Product Meeting",
+   "setting": "Dana and Eyal, planning a launch.",
+   "lines": [
+    [
+     "Dana",
+     "Who handles the launch?"
+    ],
+    [
+     "Eyal",
+     "*Al ha-rosh sheli* (leave it to me)."
+    ],
+    [
+     "Dana",
+     "Good. Maya will help. Everyone knows *yesh lah rosh gadol* (she takes real responsibility)."
+    ],
+    [
+     "Eyal",
+     "And Omer?"
+    ],
+    [
+     "Dana",
+     "*Yesh lo rosh katan* (he does only the bare minimum). He will send the invitations and go home."
+    ],
+    [
+     "Eyal",
+     "I spent the weekend trying *lishbor et ha-rosh* (to rack my brain) over the schedule."
+    ],
+    [
+     "Dana",
+     "Do not spend the night *ladfok et ha-rosh ba-kir* (banging your head against a wall) over one slide."
+    ],
+    [
+     "Eyal",
+     "You are right. I have been *rosh ba-ananim* (head in the clouds) all week."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *yesh lo rosh katan* mean?",
+    "opts": [
+     "She takes responsibility and thinks beyond the task she was given.",
+     "To think very hard about a problem.",
+     "He does only the bare minimum and never takes the initiative."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *yesh lah rosh gadol* mean?",
+    "opts": [
+     "She takes responsibility and thinks beyond the task she was given.",
+     "Leave it to me, I will gladly take care of it.",
+     "To keep trying at something that clearly will not work."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *al ha-rosh sheli* mean?",
+    "opts": [
+     "Leave it to me, I will gladly take care of it.",
+     "To think very hard about a problem.",
+     "He is a dreamer who is out of touch with practical life."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *lishbor et ha-rosh* mean?",
+    "opts": [
+     "To keep trying at something that clearly will not work.",
+     "To think very hard about a problem.",
+     "He does only the bare minimum and never takes the initiative."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *ladfok et ha-rosh ba-kir* mean?",
+    "opts": [
+     "He is a dreamer who is out of touch with practical life.",
+     "She takes responsibility and thinks beyond the task she was given.",
+     "To keep trying at something that clearly will not work."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *rosh ba-ananim* mean?",
+    "opts": [
+     "He is a dreamer who is out of touch with practical life.",
+     "He does only the bare minimum and never takes the initiative.",
+     "Leave it to me, I will gladly take care of it."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "fill",
+    "q": "The intern does exactly what he is told and nothing more. Everyone says _____.",
+    "opts": [
+     "*al ha-rosh sheli*",
+     "*yesh lo rosh katan*",
+     "*ladfok et ha-rosh ba-kir*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "Before the exam he sat for an hour trying to remember the formula. He had to _____.",
+    "opts": [
+     "*lishbor et ha-rosh*",
+     "*rosh ba-ananim*",
+     "*yesh lah rosh gadol*"
+    ],
+    "ans": 0
+   },
+   {
+    "t": "scene",
+    "q": "A colleague says \"Leave it with me, I will take care of everything.\" Which phrase does he use?",
+    "opts": [
+     "*ladfok et ha-rosh ba-kir*",
+     "*yesh lo rosh katan*",
+     "*al ha-rosh sheli*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"Head in the clouds\"?",
+    "opts": [
+     "*yesh lah rosh gadol*",
+     "*rosh ba-ananim*",
+     "*lishbor et ha-rosh*"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "3": {
+  "convo": {
+   "title": "After a Long Week",
+   "setting": "Tamar and Ben, on a balcony on Friday evening.",
+   "lines": [
+    [
+     "Tamar",
+     "Did the results come?"
+    ],
+    [
+     "Ben",
+     "Clear. *Yardah li even me-ha-lev* (a weight lifted)."
+    ],
+    [
+     "Tamar",
+     "I am glad. *Ochel li et ha-lev* (it was eating my heart) for days."
+    ],
+    [
+     "Ben",
+     "And then the neighbour played the same song again. *Zeh yotzeh li me-ha-af* (I am fed up with it)."
+    ],
+    [
+     "Tamar",
+     "And the new parking rule. *Zeh oleh li al ha-atzabim* (it annoys me)."
+    ],
+    [
+     "Ben",
+     "By Thursday *nishbar li* (I could not take any more). Then the barista drew a smiley on my cup."
+    ],
+    [
+     "Tamar",
+     "*Zeh asah li et ha-yom* (that made my day)."
+    ],
+    [
+     "Ben",
+     "Exactly. A cup with a smiley."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *zeh asah li et ha-yom* mean?",
+    "opts": [
+     "It annoys me.",
+     "I am completely fed up with it.",
+     "That made me very happy."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *zeh oleh li al ha-atzabim* mean?",
+    "opts": [
+     "I feel relieved because a worry has ended.",
+     "I cannot take any more of this.",
+     "It annoys me."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *yardah li even me-ha-lev* mean?",
+    "opts": [
+     "I am completely fed up with it.",
+     "I feel relieved because a worry has ended.",
+     "It worries me so much that I cannot rest."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *zeh yotzeh li me-ha-af* mean?",
+    "opts": [
+     "I cannot take any more of this.",
+     "I am completely fed up with it.",
+     "That made me very happy."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *nishbar li* mean?",
+    "opts": [
+     "I cannot take any more of this.",
+     "It worries me so much that I cannot rest.",
+     "It annoys me."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *ochel li et ha-lev* mean?",
+    "opts": [
+     "That made me very happy.",
+     "It worries me so much that I cannot rest.",
+     "I feel relieved because a worry has ended."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "After weeks of waiting, the test result came back clear. She breathed out and said: _____.",
+    "opts": [
+     "*nishbar li*",
+     "*yardah li even me-ha-lev*",
+     "*zeh asah li et ha-yom*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "The neighbour has played the same song for the ninth time today. _____.",
+    "opts": [
+     "*zeh yotzeh li me-ha-af*",
+     "*ochel li et ha-lev*",
+     "*zeh oleh li al ha-atzabim*"
+    ],
+    "ans": 0
+   },
+   {
+    "t": "scene",
+    "q": "A stranger pays for your coffee and you smile all morning. You say: _____.",
+    "opts": [
+     "*yardah li even me-ha-lev*",
+     "*zeh asah li et ha-yom*",
+     "*nishbar li*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"It is eating my heart\"?",
+    "opts": [
+     "*zeh oleh li al ha-atzabim*",
+     "*ochel li et ha-lev*",
+     "*zeh yotzeh li me-ha-af*"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "4": {
+  "convo": {
+   "title": "Family Dinner",
+   "setting": "A mother and her son Guy, at the table.",
+   "lines": [
+    [
+     "Mother",
+     "Guy, say something. Talking to you is *kmo ledaber el ha-kir* (like talking to a wall)."
+    ],
+    [
+     "Guy",
+     "I am listening."
+    ],
+    [
+     "Mother",
+     "Your uncle talked for two hours about parking. *Achal li et ha-moach* (he ate my brain)."
+    ],
+    [
+     "Guy",
+     "He is a *chofer* (someone who digs at one subject)."
+    ],
+    [
+     "Mother",
+     "*Sim pas* (drop it). Do you like the soup?"
+    ],
+    [
+     "Guy",
+     "*Yad al ha-lev* (hand on heart), it is the best soup in Israel."
+    ],
+    [
+     "Mother",
+     "Do not flatter me."
+    ],
+    [
+     "Guy",
+     "Fine. Now *ten li linshom* (give me room to breathe). I have an exam."
+    ],
+    [
+     "Mother",
+     "Eat first, then breathe."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *kmo ledaber el ha-kir* mean?",
+    "opts": [
+     "He talked at me for so long that I am exhausted.",
+     "The listener does not understand or does not care.",
+     "Forget it, drop the subject, stop worrying about it."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *achal li et ha-moach* mean?",
+    "opts": [
+     "Someone who talks on and on about the same thing, or keeps pressing a point.",
+     "I am telling you the truth, and I mean it sincerely.",
+     "He talked at me for so long that I am exhausted."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *chofer* mean?",
+    "opts": [
+     "Someone who talks on and on about the same thing, or keeps pressing a point.",
+     "Forget it, drop the subject, stop worrying about it.",
+     "Stop crowding me and give me some space."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *sim pas* mean?",
+    "opts": [
+     "I am telling you the truth, and I mean it sincerely.",
+     "The listener does not understand or does not care.",
+     "Forget it, drop the subject, stop worrying about it."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *yad al ha-lev* mean?",
+    "opts": [
+     "Stop crowding me and give me some space.",
+     "I am telling you the truth, and I mean it sincerely.",
+     "He talked at me for so long that I am exhausted."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *ten li linshom* mean?",
+    "opts": [
+     "The listener does not understand or does not care.",
+     "Someone who talks on and on about the same thing, or keeps pressing a point.",
+     "Stop crowding me and give me some space."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "fill",
+    "q": "Dad lectured for an hour about one parking ticket. His son groaned: \"He _____.\"",
+    "opts": [
+     "*sim pas*",
+     "*achal li et ha-moach*",
+     "*ten li linshom*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "\"I charged you the right price, _____,\" said the shopkeeper.",
+    "opts": [
+     "*yad al ha-lev*",
+     "*kmo ledaber el ha-kir*",
+     "*chofer*"
+    ],
+    "ans": 0
+   },
+   {
+    "t": "scene",
+    "q": "Your friend keeps replaying an old argument. You tell him: _____.",
+    "opts": [
+     "*ten li linshom*",
+     "*sim pas*",
+     "*achal li et ha-moach*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"Let me breathe\"?",
+    "opts": [
+     "*achal li et ha-moach*",
+     "*ten li linshom*",
+     "*sim pas*"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "5": {
+  "convo": {
+   "title": "At the Market",
+   "setting": "Rami and the stallholder Moshe, over a watch.",
+   "lines": [
+    [
+     "Rami",
+     "This watch stopped after a day. *Zeh lo shaveh klipat ha-shum* (it is worthless)."
+    ],
+    [
+     "Moshe",
+     "Take a coffee, *al cheshbon ha-bayit* (on the house)."
+    ],
+    [
+     "Rami",
+     "Show me the box first. I will not *liknot chatul ba-sak* (buy a cat in a sack)."
+    ],
+    [
+     "Moshe",
+     "Here it is, with a receipt. Deal? *Zeh ba-kis* (it is as good as done)."
+    ],
+    [
+     "Rami",
+     "Done."
+    ],
+    [
+     "Moshe",
+     "Yesterday a tourist paid triple. I *asah kupah* (made a lot of money) in one afternoon."
+    ],
+    [
+     "Rami",
+     "And the man at the next stall?"
+    ],
+    [
+     "Moshe",
+     "*Nish'aru lo rak ha-einayim li-vkot* (he lost everything). He bet on the wrong season."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *zeh lo shaveh klipat ha-shum* mean?",
+    "opts": [
+     "It is worthless.",
+     "Free of charge, because the host is paying.",
+     "To buy something without seeing what you are getting."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *al cheshbon ha-bayit* mean?",
+    "opts": [
+     "Free of charge, because the host is paying.",
+     "It is certain, as good as done.",
+     "He made a lot of money, usually in one deal."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *zeh ba-kis* mean?",
+    "opts": [
+     "It is certain, as good as done.",
+     "To buy something without seeing what you are getting.",
+     "He lost everything."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *liknot chatul ba-sak* mean?",
+    "opts": [
+     "He made a lot of money, usually in one deal.",
+     "It is worthless.",
+     "To buy something without seeing what you are getting."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *asah kupah* mean?",
+    "opts": [
+     "He made a lot of money, usually in one deal.",
+     "He lost everything.",
+     "Free of charge, because the host is paying."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *nish'aru lo rak ha-einayim li-vkot* mean?",
+    "opts": [
+     "He lost everything.",
+     "It is worthless.",
+     "It is certain, as good as done."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "fill",
+    "q": "The watch from the market stopped after one day. _____.",
+    "opts": [
+     "*zeh ba-kis*",
+     "*asah kupah*",
+     "*zeh lo shaveh klipat ha-shum*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "fill",
+    "q": "The waiter brings a free dessert and says it is _____.",
+    "opts": [
+     "*liknot chatul ba-sak*",
+     "*nish'aru lo rak ha-einayim li-vkot*",
+     "*al cheshbon ha-bayit*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "scene",
+    "q": "A friend says the deal is certain, as good as done. He says: _____.",
+    "opts": [
+     "*asah kupah*",
+     "*zeh lo shaveh klipat ha-shum*",
+     "*zeh ba-kis*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"Only his eyes are left to cry with\"?",
+    "opts": [
+     "*al cheshbon ha-bayit*",
+     "*liknot chatul ba-sak*",
+     "*nish'aru lo rak ha-einayim li-vkot*"
+    ],
+    "ans": 2
+   }
+  ]
+ },
+ "6": {
+  "convo": {
+   "title": "A Party",
+   "setting": "Lior and Shira, hanging lights in a garden.",
+   "lines": [
+    [
+     "Lior",
+     "Can you hang the lights? *Yesh li shtei yadayim smaliyot* (I am clumsy)."
+    ],
+    [
+     "Shira",
+     "Of course. See Amit over there? *Af al atzmo* (he thinks he is wonderful)."
+    ],
+    [
+     "Lior",
+     "He says he will buy a yacht. *Atah chai be-seret* (you are living in a movie), Amit."
+    ],
+    [
+     "Shira",
+     "Careful. He has a *piyuz katzar* (a short temper)."
+    ],
+    [
+     "Lior",
+     "And the host is *moshech ba-chutim* (pulling the strings) from behind the curtain."
+    ],
+    [
+     "Shira",
+     "The caterer burnt the cake. *Hu achal otah* (he is in trouble now)."
+    ],
+    [
+     "Lior",
+     "Poor man. Lights first, then cake."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *yesh li shtei yadayim smaliyot* mean?",
+    "opts": [
+     "You are dreaming and do not see how things really are.",
+     "He thinks he is wonderful and he is very proud of himself.",
+     "I am clumsy and bad at practical tasks."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *atah chai be-seret* mean?",
+    "opts": [
+     "He got what was coming to him, and now he is in trouble.",
+     "He loses his temper quickly.",
+     "You are dreaming and do not see how things really are."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *hu achal otah* mean?",
+    "opts": [
+     "He thinks he is wonderful and he is very proud of himself.",
+     "He got what was coming to him, and now he is in trouble.",
+     "He secretly controls what happens."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *af al atzmo* mean?",
+    "opts": [
+     "He loses his temper quickly.",
+     "He thinks he is wonderful and he is very proud of himself.",
+     "I am clumsy and bad at practical tasks."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *piyuz katzar* mean?",
+    "opts": [
+     "He loses his temper quickly.",
+     "He secretly controls what happens.",
+     "You are dreaming and do not see how things really are."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *moshech ba-chutim* mean?",
+    "opts": [
+     "I am clumsy and bad at practical tasks.",
+     "He secretly controls what happens.",
+     "He got what was coming to him, and now he is in trouble."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "Mia cannot hang a shelf, fix a tap or fold a map. She says: _____.",
+    "opts": [
+     "*hu achal otah*",
+     "*yesh li shtei yadayim smaliyot*",
+     "*piyuz katzar*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "He checks his reflection in every shop window. People say he _____.",
+    "opts": [
+     "*moshech ba-chutim*",
+     "*atah chai be-seret*",
+     "*af al atzmo*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "scene",
+    "q": "Your friend plans to quit his job and live off a lottery win he has not yet won. You tell him: _____.",
+    "opts": [
+     "*atah chai be-seret*",
+     "*af al atzmo*",
+     "*moshech ba-chutim*"
+    ],
+    "ans": 0
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"He pulls the strings\"?",
+    "opts": [
+     "*moshech ba-chutim*",
+     "*atah chai be-seret*",
+     "*af al atzmo*"
+    ],
+    "ans": 0
+   }
+  ]
+ },
+ "7": {
+  "convo": {
+   "title": "A Bad Day",
+   "setting": "Alon and Hila, on the way home.",
+   "lines": [
+    [
+     "Alon",
+     "The film was *al ha-panim* (a flop)."
+    ],
+    [
+     "Hila",
+     "And then Dad *yarad me-ha-pasim* (lost control) in the car."
+    ],
+    [
+     "Alon",
+     "Did he *shavar et ha-kelim* (make a scene)?"
+    ],
+    [
+     "Hila",
+     "He shouted at the parking attendant. And our cousin *nafal ba-pach* (was tricked) by the ticket seller."
+    ],
+    [
+     "Alon",
+     "Someone *sam li regel* (sabotaged me) as well. A rival moved my booking."
+    ],
+    [
+     "Hila",
+     "Will you cancel the trip?"
+    ],
+    [
+     "Alon",
+     "*Ein matzav* (no way). We are going."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *al ha-panim* mean?",
+    "opts": [
+     "He lost control of himself or of his life.",
+     "He was tricked and walked into a trap.",
+     "It is a complete failure, a flop."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *yarad me-ha-pasim* mean?",
+    "opts": [
+     "He lost his temper and made a scene.",
+     "He sabotaged me and made me fail.",
+     "He lost control of himself or of his life."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *shavar et ha-kelim* mean?",
+    "opts": [
+     "He lost his temper and made a scene.",
+     "He was tricked and walked into a trap.",
+     "No way, that is impossible."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *nafal ba-pach* mean?",
+    "opts": [
+     "He sabotaged me and made me fail.",
+     "He was tricked and walked into a trap.",
+     "It is a complete failure, a flop."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *sam li regel* mean?",
+    "opts": [
+     "No way, that is impossible.",
+     "He sabotaged me and made me fail.",
+     "He lost control of himself or of his life."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *ein matzav* mean?",
+    "opts": [
+     "It is a complete failure, a flop.",
+     "No way, that is impossible.",
+     "He lost his temper and made a scene."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "The party was empty and the music was bad. It went completely _____.",
+    "opts": [
+     "*shavar et ha-kelim*",
+     "*sam li regel*",
+     "*al ha-panim*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "fill",
+    "q": "A rival spoiled the deal on purpose at the last minute. He _____.",
+    "opts": [
+     "*al ha-panim*",
+     "*shavar et ha-kelim*",
+     "*sam li regel*"
+    ],
+    "ans": 2
+   },
+   {
+    "t": "scene",
+    "q": "A friend asks to borrow your car for a month. You answer: _____.",
+    "opts": [
+     "*ein matzav*",
+     "*yarad me-ha-pasim*",
+     "*nafal ba-pach*"
+    ],
+    "ans": 0
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"He broke the dishes\"?",
+    "opts": [
+     "*sam li regel*",
+     "*shavar et ha-kelim*",
+     "*al ha-panim*"
+    ],
+    "ans": 1
+   }
+  ]
+ },
+ "8": {
+  "convo": {
+   "title": "A Weekend by the Sea",
+   "setting": "Yael and Dror, at a seaside grill.",
+   "lines": [
+    [
+     "Yael",
+     "You are *oseh chayim* (living well) again."
+    ],
+    [
+     "Dror",
+     "Come to the grill. The steak is *al ha-esh* (excellent)."
+    ],
+    [
+     "Yael",
+     "And the fish soup?"
+    ],
+    [
+     "Dror",
+     "*Sof ha-derech* (the best there is). The chef is *ein alav* (nobody is better)."
+    ],
+    [
+     "Yael",
+     "The beach is *chaval al ha-zman* (fantastic)."
+    ],
+    [
+     "Dror",
+     "And there is no plan. I am *zorem* (going with the flow)."
+    ],
+    [
+     "Yael",
+     "Then pour me a drink."
+    ]
+   ]
+  },
+  "quiz": [
+   {
+    "t": "meaning",
+    "q": "What does *oseh chayim* mean?",
+    "opts": [
+     "It is the best, the ultimate.",
+     "He is enjoying himself and living well.",
+     "It is excellent."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *sof ha-derech* mean?",
+    "opts": [
+     "It is fantastic. Said in a different tone, it means it is awful.",
+     "It is the best, the ultimate.",
+     "He is the best, and nobody is better."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "meaning",
+    "q": "What does *chaval al ha-zman* mean?",
+    "opts": [
+     "It is fantastic. Said in a different tone, it means it is awful.",
+     "It is excellent.",
+     "Relaxed, taking things as they come."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *al ha-esh* mean?",
+    "opts": [
+     "It is excellent.",
+     "He is the best, and nobody is better.",
+     "He is enjoying himself and living well."
+    ],
+    "ans": 0
+   },
+   {
+    "t": "meaning",
+    "q": "What does *ein alav* mean?",
+    "opts": [
+     "Relaxed, taking things as they come.",
+     "It is the best, the ultimate.",
+     "He is the best, and nobody is better."
+    ],
+    "ans": 2
+   },
+   {
+    "t": "meaning",
+    "q": "What does *zorem* mean?",
+    "opts": [
+     "He is enjoying himself and living well.",
+     "Relaxed, taking things as they come.",
+     "It is fantastic. Said in a different tone, it means it is awful."
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "She spent the week on the beach with a book and a cold drink. She is _____.",
+    "opts": [
+     "*chaval al ha-zman*",
+     "*oseh chayim*",
+     "*ein alav*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "fill",
+    "q": "The steak came off the grill perfectly. It is _____.",
+    "opts": [
+     "*zorem*",
+     "*al ha-esh*",
+     "*sof ha-derech*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "scene",
+    "q": "You are happy to go wherever the day takes you. The word for you is _____.",
+    "opts": [
+     "*sof ha-derech*",
+     "*zorem*",
+     "*al ha-esh*"
+    ],
+    "ans": 1
+   },
+   {
+    "t": "literal",
+    "q": "Which idiom literally says \"A pity about the time\"?",
+    "opts": [
+     "*ein alav*",
+     "*oseh chayim*",
+     "*chaval al ha-zman*"
+    ],
+    "ans": 2
+   }
+  ]
+ }
+}
