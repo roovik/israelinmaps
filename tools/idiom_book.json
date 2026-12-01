@@ -408,7 +408,7 @@
   "items": [
    {
     "slug": "al-ha-panim",
-    "img": null,
+    "img": "book-7-01-al-hapanim",
     "he": "על הפנים",
     "tr": "al ha-panim",
     "lit": "On the face.",
@@ -418,7 +418,7 @@
    },
    {
     "slug": "yarad-me-ha-pasim",
-    "img": null,
+    "img": "book-7-02-yarad-mehapasim",
     "he": "ירד מהפסים",
     "tr": "yarad me-ha-pasim",
     "lit": "He came off the rails.",
@@ -428,7 +428,7 @@
    },
    {
     "slug": "shavar-et-ha-kelim",
-    "img": null,
+    "img": "book-7-03-shavar-hakelim",
     "he": "שבר את הכלים",
     "tr": "shavar et ha-kelim",
     "lit": "He broke the dishes.",
@@ -438,7 +438,7 @@
    },
    {
     "slug": "nafal-ba-pach",
-    "img": null,
+    "img": "book-7-04-nafal-bapach",
     "he": "נפל בפח",
     "tr": "nafal ba-pach",
     "lit": "He fell in the bin.",
@@ -448,7 +448,7 @@
    },
    {
     "slug": "sam-li-regel",
-    "img": null,
+    "img": "book-7-05-sam-li-regel",
     "he": "שם לי רגל",
     "tr": "sam li regel",
     "lit": "He put a foot on me.",
@@ -458,7 +458,7 @@
    },
    {
     "slug": "ein-matzav",
-    "img": null,
+    "img": "book-7-06-ein-matzav",
     "he": "אין מצב",
     "tr": "ein matzav",
     "lit": "There is no situation.",
