@@ -140,7 +140,7 @@
   "items": [
    {
     "slug": "zeh-asah-li-et-ha-yom",
-    "img": null,
+    "img": "book-3-01-asimon-yom",
     "he": "זה עשה לי את היום",
     "tr": "zeh asah li et ha-yom",
     "lit": "It made my day.",
@@ -160,7 +160,7 @@
    },
    {
     "slug": "yardah-li-even-me-ha-lev",
-    "img": null,
+    "img": "book-3-03-even-min-halev",
     "he": "ירדה לי אבן מהלב",
     "tr": "yardah li even me-ha-lev",
     "lit": "A stone came down off my heart.",
@@ -170,7 +170,7 @@
    },
    {
     "slug": "zeh-yotzeh-li-me-ha-af",
-    "img": null,
+    "img": "book-3-04-yotzeh-meha-af",
     "he": "זה יוצא לי מהאף",
     "tr": "zeh yotzeh li me-ha-af",
     "lit": "It is coming out of my nose.",
@@ -180,7 +180,7 @@
    },
    {
     "slug": "nishbar-li",
-    "img": null,
+    "img": "book-3-05-nishbar-li",
     "he": "נשבר לי",
     "tr": "nishbar li",
     "lit": "It broke for me.",
@@ -190,7 +190,7 @@
    },
    {
     "slug": "ochel-li-et-ha-lev",
-    "img": null,
+    "img": "book-3-06-ochel-halev",
     "he": "אוכל לי את הלב",
     "tr": "ochel li et ha-lev",
     "lit": "It is eating my heart.",
@@ -207,7 +207,7 @@
   "items": [
    {
     "slug": "kmo-ledaber-el-ha-kir",
-    "img": null,
+    "img": "book-4-01-kmo-kir",
     "he": "כמו לדבר אל הקיר",
     "tr": "kmo ledaber el ha-kir",
     "lit": "Like talking to the wall.",
@@ -217,7 +217,7 @@
    },
    {
     "slug": "achal-li-et-ha-moach",
-    "img": null,
+    "img": "book-4-02-ochel-moach",
     "he": "אכל לי את המוח",
     "tr": "achal li et ha-moach",
     "lit": "He ate my brain.",
@@ -227,7 +227,7 @@
    },
    {
     "slug": "chofer",
-    "img": null,
+    "img": "book-4-03-chofer",
     "he": "חופר",
     "tr": "chofer",
     "lit": "Digging.",
@@ -237,7 +237,7 @@
    },
    {
     "slug": "sim-pas",
-    "img": null,
+    "img": "book-4-04-sim-pas",
     "he": "שים פס",
     "tr": "sim pas",
     "lit": "Put a line.",
@@ -247,7 +247,7 @@
    },
    {
     "slug": "yad-al-ha-lev",
-    "img": null,
+    "img": "book-4-05-yad-al-halev",
     "he": "יד על הלב",
     "tr": "yad al ha-lev",
     "lit": "Hand on the heart.",
@@ -257,7 +257,7 @@
    },
    {
     "slug": "ten-li-linshom",
-    "img": null,
+    "img": "book-4-06-ten-li-linshom",
     "he": "תן לי לנשום",
     "tr": "ten li linshom",
     "lit": "Let me breathe.",
