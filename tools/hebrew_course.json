@@ -1979,20 +1979,20 @@
      "lit": "He ate it."
     },
     {
-     "en": "That made my day",
+     "en": "That made me happy",
      "t": "זה עשה לי את היום",
      "r": "zeh asah li et ha-yom",
      "img": "☀️",
-     "note": "The same idea as in English.",
+     "note": "English has the same idiom: that made my day.",
      "lit": "It made me the day."
     },
     {
-     "en": "Like talking to a wall",
+     "en": "The listener doesn't understand",
      "t": "כמו לדבר אל הקיר",
      "r": "kmo ledaber el ha-kir",
      "img": "🧱",
-     "note": "Nobody is listening.",
-     "lit": "Like talking to the wall."
+     "note": "English has the same idiom.",
+     "lit": "Like talking to a wall."
     },
     {
      "en": "It's worthless",
@@ -2002,7 +2002,7 @@
      "lit": "It is not worth the garlic peel."
     },
     {
-     "en": "It gets on my nerves",
+     "en": "It annoys me",
      "t": "זה עולה לי על העצבים",
      "r": "zeh oleh li al ha-atzabim",
      "img": "😤",
