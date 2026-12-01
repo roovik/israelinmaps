@@ -1933,73 +1933,80 @@
      "t": "יש לו ראש קטן",
      "r": "yesh lo rosh katan",
      "img": "🫥",
-     "note": "Literally, he has a small head. Someone who does exactly what is asked and not one bit more."
+     "note": "Someone who does exactly what is asked and not one bit more.",
+     "lit": "He has a small head."
     },
     {
      "en": "She takes real responsibility",
      "t": "יש לה ראש גדול",
      "r": "yesh lah rosh gadol",
      "img": "🧠",
-     "note": "Literally, she has a big head. The opposite of rosh katan, and high praise at work."
+     "note": "The opposite of rosh katan, and high praise at work.",
+     "lit": "She has a big head."
     },
     {
      "en": "Now I get it",
      "t": "נפל לי האסימון",
      "r": "nafal li ha-asimon",
      "img": "💡",
-     "note": "Literally, my token dropped. Old public phones took metal tokens, and the call went through when the token fell."
+     "note": "Old public phones took metal tokens, and the call went through when the token fell.",
+     "lit": "My token fell."
     },
     {
      "en": "I'm clumsy",
      "t": "יש לי שתי ידיים שמאליות",
      "r": "yesh li shtei yadayim smaliyot",
      "img": "🙌",
-     "note": "Literally, I have two left hands."
+     "lit": "I have two left hands."
     },
     {
      "en": "You're dreaming",
      "t": "אתה חי בסרט",
      "r": "atah chai be-seret",
      "img": "🎬",
-     "note": "Literally, you live in a movie. Out of touch with reality.",
+     "note": "Out of touch with reality.",
      "t_f": "את חיה בסרט",
      "r_f": "at chayah be-seret",
-     "gender": "listener"
+     "gender": "listener",
+     "lit": "You live in a movie."
     },
     {
      "en": "He's in trouble",
      "t": "הוא אכל אותה",
      "r": "hu achal otah",
      "img": "😬",
-     "note": "Literally, he ate it. Said when someone gets caught or takes the blame."
+     "note": "Said when someone gets caught or takes the blame.",
+     "lit": "He ate it."
     },
     {
      "en": "That made my day",
      "t": "זה עשה לי את היום",
      "r": "zeh asah li et ha-yom",
      "img": "☀️",
-     "note": "The same idea as in English."
+     "note": "The same idea as in English.",
+     "lit": "It made me the day."
     },
     {
      "en": "Like talking to a wall",
      "t": "כמו לדבר אל הקיר",
      "r": "kmo ledaber el ha-kir",
      "img": "🧱",
-     "note": "Nobody is listening."
+     "note": "Nobody is listening.",
+     "lit": "Like talking to the wall."
     },
     {
      "en": "It's worthless",
      "t": "זה לא שווה קליפת השום",
      "r": "zeh lo shaveh klipat ha-shum",
      "img": "🧄",
-     "note": "Literally, it's not worth a garlic peel."
+     "lit": "It is not worth the garlic peel."
     },
     {
      "en": "It gets on my nerves",
      "t": "זה עולה לי על העצבים",
      "r": "zeh oleh li al ha-atzabim",
      "img": "😤",
-     "note": "Literally, it climbs onto my nerves."
+     "lit": "It climbs onto my nerves."
     }
    ],
    "dialogue": [
