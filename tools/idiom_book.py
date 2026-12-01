@@ -70,7 +70,7 @@ def ib_build():
         body = cr + f'<h1>Quiz: {E(c["title"])}</h1><p>Choose the best answer.</p><div id="qz"></div><div class="sc" id="sc"></div><script>' + IBJS.replace('__DATA__', data) + '</script>'
         wr(f'hebrew/idioms/book/{c["slug"]}/quiz/index.html', ibpage(f'Hebrew Idioms Quiz: {c["title"]}', f'Ten questions on the six Hebrew idioms about {c["title"].lower()}.', f'{IBU}{c["slug"]}/quiz/', body)); n += 1
     ch = ''.join(f'<a class="chl" href="{IBU}{c["slug"]}/"><small>Chapter {c["n"]}</small><b>{E(c["title"])}</b></a>' for c in IB)
-    dl = f'<a class="chl" href="{IBU}Hebrew-Idioms-48-Everyday-Expressions.pdf" download><small>Free PDF, 6x9, 121 pages</small><b>Download the book</b></a>'
+    dl = ''
     body = ('<h1>Israeli Idioms</h1><p class="lead">Forty-eight everyday Hebrew idioms in eight chapters. Each one has the Hebrew, a transliteration, the literal meaning, a plain meaning, the story behind it and related expressions.</p>' + dl + ch)
     desc = 'Forty-eight everyday Hebrew idioms with transliteration, literal and plain meanings, origins and related expressions.'
     wr('hebrew/idioms/book/index.html', ibpage('Israeli Idioms: Hebrew idioms explained', desc, IBU, body))
