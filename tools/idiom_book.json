@@ -475,7 +475,7 @@
   "items": [
    {
     "slug": "oseh-chayim",
-    "img": null,
+    "img": "book-8-01-oseh-chayim",
     "he": "עושה חיים",
     "tr": "oseh chayim",
     "lit": "Making life.",
@@ -485,7 +485,7 @@
    },
    {
     "slug": "sof-ha-derech",
-    "img": null,
+    "img": "book-8-02-sof-haderech",
     "he": "סוף הדרך",
     "tr": "sof ha-derech",
     "lit": "The end of the road.",
