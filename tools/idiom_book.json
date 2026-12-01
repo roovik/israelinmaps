@@ -150,7 +150,7 @@
    },
    {
     "slug": "zeh-oleh-li-al-ha-atzabim",
-    "img": null,
+    "img": "book-3-02-atzabim",
     "he": "זה עולה לי על העצבים",
     "tr": "zeh oleh li al ha-atzabim",
     "lit": "It climbs onto my nerves.",
@@ -274,7 +274,7 @@
   "items": [
    {
     "slug": "zeh-lo-shaveh-klipat-ha-shum",
-    "img": null,
+    "img": "book-5-01-klipat-shum",
     "he": "זה לא שווה קליפת השום",
     "tr": "zeh lo shaveh klipat ha-shum",
     "lit": "It is not worth a garlic peel.",
@@ -284,7 +284,7 @@
    },
    {
     "slug": "al-cheshbon-ha-bayit",
-    "img": null,
+    "img": "book-5-02-al-cheshbon-habayit",
     "he": "על חשבון הבית",
     "tr": "al cheshbon ha-bayit",
     "lit": "On the house's account.",
@@ -294,7 +294,7 @@
    },
    {
     "slug": "zeh-ba-kis",
-    "img": null,
+    "img": "book-5-03-zeh-bakis",
     "he": "זה בכיס",
     "tr": "zeh ba-kis",
     "lit": "It is in the pocket.",
@@ -304,7 +304,7 @@
    },
    {
     "slug": "liknot-chatul-ba-sak",
-    "img": null,
+    "img": "book-5-04-chatul-basak",
     "he": "לקנות חתול בשק",
     "tr": "liknot chatul ba-sak",
     "lit": "To buy a cat in a sack.",
@@ -314,7 +314,7 @@
    },
    {
     "slug": "asah-kupah",
-    "img": null,
+    "img": "book-5-05-asah-kupah",
     "he": "עשה קופה",
     "tr": "asah kupah",
     "lit": "He made the cashbox.",
@@ -324,7 +324,7 @@
    },
    {
     "slug": "nisharu-lo-rak-ha-einayim-li-vkot",
-    "img": null,
+    "img": "book-5-06-einayim-livkot",
     "he": "נשארו לו רק העיניים לבכות",
     "tr": "nish'aru lo rak ha-einayim li-vkot",
     "lit": "Only his eyes are left to cry with.",
@@ -341,7 +341,7 @@
   "items": [
    {
     "slug": "yesh-li-shtei-yadayim-smaliyot",
-    "img": null,
+    "img": "book-6-01-two-left-hands",
     "he": "יש לי שתי ידיים שמאליות",
     "tr": "yesh li shtei yadayim smaliyot",
     "lit": "I have two left hands.",
@@ -351,7 +351,7 @@
    },
    {
     "slug": "atah-chai-be-seret",
-    "img": null,
+    "img": "book-6-02-chai-beseret",
     "he": "אתה חי בסרט",
     "tr": "atah chai be-seret",
     "lit": "You are living in a movie.",
@@ -361,7 +361,7 @@
    },
    {
     "slug": "hu-achal-otah",
-    "img": null,
+    "img": "book-6-03-achal-otah",
     "he": "הוא אכל אותה",
     "tr": "hu achal otah",
     "lit": "He ate it.",
@@ -371,7 +371,7 @@
    },
    {
     "slug": "af-al-atzmo",
-    "img": null,
+    "img": "book-6-04-af-al-atzmo",
     "he": "עף על עצמו",
     "tr": "af al atzmo",
     "lit": "He flies on himself.",
@@ -381,7 +381,7 @@
    },
    {
     "slug": "piyuz-katzar",
-    "img": null,
+    "img": "book-6-05-piyuz-katzar",
     "he": "פיוז קצר",
     "tr": "piyuz katzar",
     "lit": "A short fuse.",
@@ -391,7 +391,7 @@
    },
    {
     "slug": "moshech-ba-chutim",
-    "img": null,
+    "img": "book-6-06-moshech-bachutim",
     "he": "מושך בחוטים",
     "tr": "moshech ba-chutim",
     "lit": "He pulls the strings.",
