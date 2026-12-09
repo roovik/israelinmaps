@@ -9,7 +9,7 @@ def ibmd(s):
     s = re.sub(r'(^|[\s(>])"(?=\S)', lambda m: m.group(1) + '“', s).replace('"', '”').replace("'", '’')
     return re.sub(r'\*(.+?)\*', r'<i>\1</i>', s)
 IBCSS = """<style>
-.ib{max-width:640px;margin:0 auto;--n:#0a2566;--g:#f8ba2f}
+.ib{max-width:640px;margin:0 auto;--n:#3159a8;--g:#f8ba2f}
 .ib h1{color:var(--fg)!important;opacity:1!important}
 .ib .crumb{font-size:14px;margin:0 0 10px}
 .ib .mos{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:14px 0}

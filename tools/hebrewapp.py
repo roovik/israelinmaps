@@ -3,18 +3,18 @@ TABS = [("travel", "Travel", "שלום", "/hebrew/travel/"), ("alphabet", "Alef 
         ("numbers", "Numbers", "123", "/hebrew/numbers/"), ("time", "Time", "זמן", "/hebrew/time/"), ("wordplay", "Wordplay", "הודו", "/wordplay/cards/"), ("site", "Site", "\u2630", "/")]
 APPHTML = r"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Hebrew by Israel NOWlej</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<link rel="manifest" href="/hebrew/app/manifest.webmanifest"><meta name="theme-color" content="#0a2566">
+<link rel="manifest" href="/hebrew/app/manifest.webmanifest"><meta name="theme-color" content="#3159a8">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Hebrew">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="/hebrew/app/icons/apple-touch-icon.png">
 <link rel="icon" href="/hebrew/app/icons/icon-192.png">
 <style>
-html,body{margin:0;height:100%;background:#0a2566;overscroll-behavior:none;-webkit-text-size-adjust:100%}
+html,body{margin:0;height:100%;background:#3159a8;overscroll-behavior:none;-webkit-text-size-adjust:100%}
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 #app{position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:480px;background:#e8ecf5;display:flex;flex-direction:column;box-shadow:0 0 0 1px rgba(0,0,0,.2)}
-#app{position:fixed;box-sizing:border-box;border:3px solid #fff}#mast{background:#fff;border-bottom:3px solid #f8ba2f;padding:calc(6px + env(safe-area-inset-top)) 16px 8px}#mast[hidden]{display:none}.mrow{display:flex;align-items:center;gap:8px}.mrow img{display:block;height:30px;width:auto}.msp{flex:1}.ms{color:#0a2566;font-weight:700;font-size:14px;text-decoration:none}.mnav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}.mnav a{text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:7px 2px;border-radius:6px}#mtab[hidden]{display:none}#mtab{position:absolute;left:4px;top:env(safe-area-inset-top);z-index:5;width:40px;height:16px;border:0;border-radius:0 0 10px 10px;background:#0a2566;color:#ffc700;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;opacity:.92}#stage{position:relative;flex:1;min-height:0;background:#e8ecf5}#app.mo iframe{top:0;height:100%}#app.site #mast{border-bottom:0;padding-bottom:0}#app.site .mnav{margin-top:6px}#app.site .mnav a{margin-bottom:6px}#app.site .mnav a.sel{margin-bottom:0;border-radius:6px 6px 0 0;padding-bottom:13px;box-shadow:none!important}#mclose{border:0;background:#0a2566;color:#ffc700;width:34px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
+#app{position:fixed;box-sizing:border-box;border:3px solid #fff}#mast{background:#fff;border-bottom:3px solid #f8ba2f;padding:calc(6px + env(safe-area-inset-top)) 16px 8px}#mast[hidden]{display:none}.mrow{display:flex;align-items:center;gap:8px}.mrow img{display:block;height:30px;width:auto}.msp{flex:1}.ms{color:#3159a8;font-weight:700;font-size:14px;text-decoration:none}.mnav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}.mnav a{text-align:center;color:#fff;text-decoration:none;font-weight:700;font-size:13px;padding:7px 2px;border-radius:6px}#mtab[hidden]{display:none}#mtab{position:absolute;left:4px;top:env(safe-area-inset-top);z-index:5;width:40px;height:16px;border:0;border-radius:0 0 10px 10px;background:#3159a8;color:#ffc700;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer;opacity:.92}#stage{position:relative;flex:1;min-height:0;background:#e8ecf5}#app.mo iframe{top:0;height:100%}#app.site #mast{border-bottom:0;padding-bottom:0}#app.site .mnav{margin-top:6px}#app.site .mnav a{margin-bottom:6px}#app.site .mnav a.sel{margin-bottom:0;border-radius:6px 6px 0 0;padding-bottom:13px;box-shadow:none!important}#mclose{border:0;background:#3159a8;color:#ffc700;width:34px;height:28px;border-radius:7px;display:flex;align-items:center;justify-content:center;padding:0;cursor:pointer}
 iframe{position:absolute;left:0;right:0;top:env(safe-area-inset-top);bottom:0;width:100%;height:calc(100% - env(safe-area-inset-top));border:0;background:#e8ecf5;opacity:0;visibility:hidden}
 iframe.on{opacity:1;visibility:visible}
-#tabs{display:flex;background:#0a2566;border-top:3px solid #f8ba2f;padding-bottom:env(safe-area-inset-bottom)}
+#tabs{display:flex;background:#3159a8;border-top:3px solid #f8ba2f;padding-bottom:env(safe-area-inset-bottom)}
 #tabs button{flex:1;border:0;background:transparent;color:#cfd8f3;padding:6px 2px 7px;font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px}
 #tabs .g{font-size:21px;font-weight:800;line-height:1.15;height:26px;display:flex;align-items:center}
 #tabs .l{font-size:11px;font-weight:700;letter-spacing:.02em}
@@ -59,7 +59,7 @@ def hebrew_app():
     html = APPHTML.replace('__FRAMES__', frames).replace('__TABS__', tabs).replace('__DATA__', json.dumps([[k, n, g, u] for k, n, g, u in TABS], ensure_ascii=False))
     wr('hebrew/app/index.html', html)
     man = {"name": "Hebrew by Israel NOWlej", "short_name": "Hebrew", "description": "Travel Hebrew, the alphabet, numbers and wordplay in one app.", "lang": "en", "dir": "ltr",
-           "start_url": "/hebrew/app/?source=app", "scope": "/hebrew/app/", "display": "standalone", "orientation": "portrait", "background_color": "#0a2566", "theme_color": "#0a2566",
+           "start_url": "/hebrew/app/?source=app", "scope": "/hebrew/app/", "display": "standalone", "orientation": "portrait", "background_color": "#3159a8", "theme_color": "#3159a8",
            "icons": [{"src": "/hebrew/app/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/hebrew/app/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                      {"src": "/hebrew/app/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
     wr('hebrew/app/manifest.webmanifest', json.dumps(man, indent=1))

@@ -113,7 +113,7 @@ wr('wordplay/index.html', pre + hub + post)
 
 # ---------- flash cards and quiz page
 FLASH_CSS = """<style>
-.fc h1{color:var(--fg)!important;opacity:1!important}.fc{--n:#0a2566;--g:#f8ba2f;max-width:760px;margin:0 auto}
+.fc h1{color:var(--fg)!important;opacity:1!important}.fc{--n:#3159a8;--g:#f8ba2f;max-width:760px;margin:0 auto}
 .fc .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
 .fc button{font:inherit;font-weight:700;border:2px solid var(--g);background:var(--n);color:#fff;border-radius:8px;padding:8px 14px;cursor:pointer}
 .fc button[aria-pressed=true],.fc button.on{background:var(--g);color:#1a1400}

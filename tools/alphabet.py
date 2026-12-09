@@ -73,7 +73,7 @@ function draw(){tabs();if(tab=='l')letters();else if(tab=='s')looks();else if(ta
 draw()})();
 </script>"""
 ABCSS = """<style>
-.ab{max-width:560px;margin:0 auto;--n:#0a2566;--g:#f8ba2f}.ab h1{color:var(--fg)!important;opacity:1!important}
+.ab{max-width:560px;margin:0 auto;--n:#3159a8;--g:#f8ba2f}.ab h1{color:var(--fg)!important;opacity:1!important}
 .ab .ctabs{display:flex;gap:6px;margin:10px 0}.ab .ct{flex:1;padding:9px 4px;border:2px solid var(--g);border-radius:10px;background:#fff;color:var(--n);font-weight:700;font-size:15px;font-family:inherit;cursor:pointer}.ab .ct.on{background:var(--g)}
 .ab #cbody,.ab #nbody{background:var(--n);border:3px solid var(--g);border-radius:14px;padding:12px;color:#fff;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:28px 28px}
 .ab [hidden]{display:none!important}.ab h2{color:#fff;font-size:18px;margin:6px 0}
@@ -97,7 +97,7 @@ def alphabet():
     wr('hebrew/alphabet/index.html', page('Hebrew Alphabet: hear every letter and read the signs', 'Learn the 22 Hebrew letters with sounds, example words, look-alike pairs, real signs and a quiz. Built for your phone.', 'https://israelnowlej.com/hebrew/alphabet/', body, CSS + ABCSS))
 
 import hashlib
-AB_PWA = ('<link rel="manifest" href="/hebrew/alphabet/manifest.webmanifest"><meta name="theme-color" content="#0a2566">'
+AB_PWA = ('<link rel="manifest" href="/hebrew/alphabet/manifest.webmanifest"><meta name="theme-color" content="#3159a8">'
  '<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Aleph-Taf">'
  '<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="/hebrew/alphabet/icons/apple-touch-icon.png">')
 AB_REG = ("<script>['gesturestart','gesturechange','gestureend'].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault()})});document.addEventListener('touchmove',function(e){if(e.touches.length>1)e.preventDefault()},{passive:false});"
@@ -110,7 +110,7 @@ def alphabet_app():
             + ABJS.replace('__DATA__', data) + '<script src="/hebrew/say.js" defer></script><p class="small"><a href="/hebrew/">All Hebrew</a></p></div>' + AB_REG)
     wr('hebrew/alphabet/index.html', page('Hebrew Alphabet: hear every letter and read the signs', 'Learn the 22 Hebrew letters with sounds, similar letters, real signs and a quiz. Installs as an app on your phone.', 'https://israelnowlej.com/hebrew/alphabet/', body, CSS + ABCSS + ABFULL + AB_PWA))
     man = {"name": "Hebrew Alphabet, Aleph to Taf", "short_name": "Aleph-Taf", "description": "Hear the Hebrew letters and read real signs.", "lang": "en", "dir": "ltr",
-           "start_url": "/hebrew/alphabet/?source=app", "scope": "/hebrew/alphabet/", "display": "standalone", "orientation": "portrait", "background_color": "#0a2566", "theme_color": "#0a2566",
+           "start_url": "/hebrew/alphabet/?source=app", "scope": "/hebrew/alphabet/", "display": "standalone", "orientation": "portrait", "background_color": "#3159a8", "theme_color": "#3159a8",
            "icons": [{"src": "/hebrew/alphabet/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/hebrew/alphabet/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                      {"src": "/hebrew/alphabet/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
     wr('hebrew/alphabet/manifest.webmanifest', json.dumps(man, indent=1))

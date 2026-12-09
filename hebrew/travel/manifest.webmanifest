@@ -6,8 +6,8 @@
  "scope": "/hebrew/travel/",
  "display": "standalone",
  "orientation": "portrait",
- "background_color": "#0a2566",
- "theme_color": "#0a2566",
+ "background_color": "#3159a8",
+ "theme_color": "#3159a8",
  "icons": [
   {
    "src": "/hebrew/travel/icons/icon-192.png",

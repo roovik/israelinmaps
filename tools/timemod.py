@@ -36,7 +36,7 @@ function quiz(){if(!Q.length)newQ();if(qi>=Q.length){$('tbody').innerHTML='<div 
 draw()})();
 </script>"""
 TCSS = """<style>
-.ab .tg{display:grid;grid-template-columns:1fr;gap:6px}.ab .qfb .tg{margin-top:6px}.ab .qfb .wr{border-color:currentColor;text-align:left}.ab .qfl{display:block}.ab .asm a{color:#ffc700}.ab .svt{display:flex;gap:8px;justify-content:center;margin:2px 0 8px}.ab .svt button{border:2px solid #ffc700;background:transparent;color:#fff;border-radius:999px;padding:6px 14px;font:700 14px system-ui,sans-serif;cursor:pointer}.ab .svt button[aria-pressed=true]{background:#ffc700;color:#0a2566}
+.ab .tg{display:grid;grid-template-columns:1fr;gap:6px}.ab .qfb .tg{margin-top:6px}.ab .qfb .wr{border-color:currentColor;text-align:left}.ab .qfl{display:block}.ab .asm a{color:#ffc700}.ab .svt{display:flex;gap:8px;justify-content:center;margin:2px 0 8px}.ab .svt button{border:2px solid #ffc700;background:transparent;color:#fff;border-radius:999px;padding:6px 14px;font:700 14px system-ui,sans-serif;cursor:pointer}.ab .svt button[aria-pressed=true]{background:#ffc700;color:#3159a8}
 .ab .sc{background:rgba(255,255,255,.1);border-color:transparent;gap:1px}.ab .sc .st{font-size:11px;line-height:1.25;font-weight:400;color:#fff;opacity:1}.ab .sc .st b{font-size:11px;font-weight:700;color:#ffe08a;display:inline}.ab .sc .sh{font-size:19px}.ab .sc .st,.ab .sc .sh{background:none!important;border:0!important;padding:0!important;box-shadow:none!important;margin:0!important}.ab .aopts{display:flex;flex-direction:column;gap:8px;margin:8px 0}.ab .ao{width:100%;font-size:17px!important;line-height:1.25;padding:10px 12px}.ab .sc:active{border-color:#ffc700}.ab .qfb{font-size:18px;font-weight:800;text-align:center;margin:6px 0}.ab .qok{color:#7dffa0}.ab .qno{color:#ffb4a8}
 @media(min-width:701px){.ab #tbody>.tg{grid-template-columns:1fr 1fr}}
 </style>"""
@@ -48,7 +48,7 @@ def time_app():
     pwa = AB_PWA.replace('/hebrew/alphabet/', '/hebrew/time/').replace('Aleph-Taf', 'Hebrew Time')
     wr('hebrew/time/index.html', page('Hebrew Time: days, today and tomorrow, hours and holidays', 'Learn the Hebrew words for the days of the week, yesterday and tomorrow, parts of the day, months and holidays. Tap to hear each one. Installs as an app on your phone.', 'https://israelnowlej.com/hebrew/time/', body, css + pwa))
     man = {"name": "Hebrew Time", "short_name": "Time", "description": "Days, today and tomorrow, hours and holidays in Hebrew.", "lang": "en", "dir": "ltr",
-           "start_url": "/hebrew/time/?source=app", "scope": "/hebrew/time/", "display": "standalone", "orientation": "portrait", "background_color": "#0a2566", "theme_color": "#0a2566",
+           "start_url": "/hebrew/time/?source=app", "scope": "/hebrew/time/", "display": "standalone", "orientation": "portrait", "background_color": "#3159a8", "theme_color": "#3159a8",
            "icons": [{"src": "/hebrew/time/icons/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/hebrew/time/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
                      {"src": "/hebrew/time/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
     wr('hebrew/time/manifest.webmanifest', json.dumps(man, indent=1))
