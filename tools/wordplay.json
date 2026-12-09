@@ -243,6 +243,21 @@
     "hebrew-bible"
    ],
    "mean": "Army. Valor. Wealth."
+  },
+  {
+   "slug": "hishtamtut",
+   "title": "Hishtamtut",
+   "he": "השתמטות",
+   "card": "Draft evasion, from a root that means to slip away or drop.",
+   "def": "<i>Hishtamtut</i> is the Hebrew word for draft evasion. It comes from the root sh-m-t, which means to drop, let slip or release. The same root gives <i>shmita</i>, the sabbatical year when land and debts are released. A <i>mishtamet</i> is a person who slips out from under a duty, most often military service. The word is a charge, and the people it targets reject it. Critics say that exempting full-time yeshiva students from the <a href=\"/g/israel-defense-forces/\">IDF</a> lets one sector avoid a burden that everyone else carries. <a href=\"/g/haredim/\">Haredi</a> leaders answer that Torah study is itself a form of national defense and that army life threatens a way of life that rebuilt Jewish learning after the Holocaust. In December 2026 the argument sits at the center of coalition talks. Reports say that <a href=\"/g/gadi-eisenkot/\">Gadi Eisenkot</a>'s Yashar party discussed a framework with <a href=\"/g/united-torah-judaism/\">United Torah Judaism</a> that would exempt full-time yeshiva students, and the terms were not signed. <a href=\"/g/naftali-bennett/\">Naftali Bennett</a> criticized the leaked text, and Eisenkot called the leak disinformation.",
+   "see": [
+    "israel-defense-forces",
+    "haredim",
+    "united-torah-judaism",
+    "gadi-eisenkot",
+    "knesset"
+   ],
+   "mean": "Draft evasion. Slipping away. Shirking duty."
   }
  ]
 }
